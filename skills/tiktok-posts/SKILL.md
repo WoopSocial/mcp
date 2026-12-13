@@ -51,7 +51,7 @@ Explain both in one line each and let the user pick:
   - `isYourBrand`: the post promotes the user's own business, product or service.
   - `isBrandedContent`: someone paid them or gave them something to post it (a paid partnership).
   Ask if the post promotes anything. Both can be false for ordinary posts.
-- **Cover** (video only, optional): WoopSocial adds the user's image as a single frame at the very start of the video. Tell the user this before using it. Without one, they can pick the cover in TikTok.
+- **Cover** (video only, optional): WoopSocial sends the user's image to TikTok as the video's cover. Without a cover, they can pick one in TikTok.
 
 The API needs `allowComment`, `allowDuet`, `allowStitch`, `isYourBrand`, `isBrandedContent` and `autoAddMusic` on every TikTok target, so always send all six as true or false.
 
